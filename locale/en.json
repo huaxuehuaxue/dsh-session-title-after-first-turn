@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session title after first turn",
+    "description": "Names a session once its first turn has ended. During the turn the list shows the first words of the first message; when the model is idle, one small request replaces it with an LLM title. Keeps the title request off the first turn, which matters for local models."
+  }
+}

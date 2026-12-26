@@ -1,0 +1,15 @@
+# Bundle patch: one host plugin row.
+#
+# The title service accepts a single provider, so keep the built-in
+# `session-title-llm` row disabled in your profile while this bundle is enabled.
+# Every field below is optional: the plugin's Config supplies the same defaults.
+- insert:
+    - id: session-title-after-first-turn
+      name: dsh-session-title-after-first-turn
+      config:
+        idleDebounceMs: 1500
+        targetWords: 5
+        targetCjkCharacters: 10
+        maxInputBytes: 4096
+        maxOutputTokens: 256
+        timeoutMs: 60000
